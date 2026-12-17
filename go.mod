@@ -4,7 +4,7 @@ go 1.27.3
 
 require (
 	github.com/fireflycore/go-micro v1.7.6
-	github.com/fireflycore/go-utils v0.3.9
+	github.com/fireflycore/go-utils v0.3.10
 	github.com/google/uuid v1.6.0
 	go.mongodb.org/mongo-driver/v2 v2.5.0
 	go.opentelemetry.io/contrib/instrumentation/go.mongodb.org/mongo-driver/v2/mongo/otelmongo v0.0.0-20260313150254-340d326bb900
